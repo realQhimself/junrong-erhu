@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Jun Rong 戎峻</title>
+  <meta name="description" content="Photo gallery of Jun Rong (戎峻) — Erhu performer.">
+  <link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <meta property="og:title" content="Gallery — Jun Rong 戎峻">
+  <meta property="og:description" content="Photo gallery of Jun Rong — Erhu performer.">
+  <meta property="og:image" content="assets/images/hero-1.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@400;500&family=Noto+Serif+SC:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav scrolled">
+    <a href="index.html" class="nav-logo">Jun Rong <span class="cn">戎峻</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="media.html">Media</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><button class="lang-toggle">中文</button></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="media.html">Media</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <button class="lang-toggle">中文</button>
+  </div>
+
+  <!-- Gallery -->
+  <section class="section" style="padding-top: 140px;">
+    <div class="section-header">
+      <p class="label" lang="en">Photos</p>
+      <p class="label" lang="zh">照片</p>
+      <h2 lang="en">Gallery</h2>
+      <h2 lang="zh">相册</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="assets/images/hero-1.jpg" alt="Jun Rong performing erhu"></div>
+      <div class="gallery-item"><img src="assets/images/portrait.jpg" alt="Jun Rong portrait"></div>
+      <div class="gallery-item"><img src="assets/images/gallery-1.jpg" alt="Jun Rong performing"></div>
+      <div class="gallery-item"><img src="assets/images/gallery-2.jpg" alt="Jun Rong performing"></div>
+      <div class="gallery-item"><img src="assets/images/hero-2.jpg" alt="Jun Rong performing"></div>
+      <div class="gallery-item"><img src="assets/images/hero-3.jpg" alt="Jun Rong performing"></div>
+      <div class="gallery-item"><img src="assets/images/cd-promo.jpg" alt="Jun Rong CD recording"></div>
+      <div class="gallery-item"><img src="assets/images/cd-cover.jpg" alt="Liu Tianhua CD cover"></div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox">
+    <button class="lightbox-close">&times;</button>
+    <button class="lightbox-nav lightbox-prev">&lsaquo;</button>
+    <button class="lightbox-nav lightbox-next">&rsaquo;</button>
+    <img src="" alt="Gallery image">
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2026 Jun Rong. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
